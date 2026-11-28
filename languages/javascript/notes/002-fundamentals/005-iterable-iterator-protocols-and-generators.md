@@ -196,6 +196,7 @@ adapter used by `for await...of` resolves that promise-valued element.
 </details>
 
 **Previous:** [004 — Collection Traversal & Iteration](004-collection-traversal-and-iteration.md).
+**Next:** [006 — Strings: Fundamentals & Core APIs](006-strings-fundamentals-and-core-apis.md).
 
 ---
 

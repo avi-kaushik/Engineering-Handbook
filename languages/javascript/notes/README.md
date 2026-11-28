@@ -42,6 +42,9 @@ notes/
 | 003 | Loops & Control Flow: Conditions, Execution Order, break & continue | [003-loops-and-control-flow.md](002-fundamentals/003-loops-and-control-flow.md) |
 | 004 | Collection Traversal: Enumeration, Iterables, Array Methods & Sparse Arrays | [004-collection-traversal-and-iteration.md](002-fundamentals/004-collection-traversal-and-iteration.md) |
 | 005 | Iterable & Iterator Protocols, Generators & Async Iteration | [005-iterable-iterator-protocols-and-generators.md](002-fundamentals/005-iterable-iterator-protocols-and-generators.md) |
+| 006 | Strings: Primitive Semantics, Coercion, Core APIs & Templates | [006-strings-fundamentals-and-core-apis.md](002-fundamentals/006-strings-fundamentals-and-core-apis.md) |
+| 007 | Strings: Unicode Units, Normalisation, Encoding & Internationalization | [007-strings-unicode-encoding-and-i18n.md](002-fundamentals/007-strings-unicode-encoding-and-i18n.md) |
+| 008 | Strings: Regex, Performance, Injection Boundaries & Identity Policies | [008-strings-regex-performance-and-security.md](002-fundamentals/008-strings-regex-performance-and-security.md) |
 
 ---
 
