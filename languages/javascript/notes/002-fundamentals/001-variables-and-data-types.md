@@ -42,6 +42,9 @@ former; see
 
 Reference: [MDN type overview](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Data_structures).
 
+Array-specific length, holes and identity rules are covered in
+[Arrays — Fundamentals](../004-arrays/001-arrays-fundamentals-identity-and-memory.md).
+
 ### Symbol — keys without accidental collisions
 
 Symbols give independent code non-colliding property keys. **Descriptions label; they

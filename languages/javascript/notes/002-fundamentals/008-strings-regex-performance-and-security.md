@@ -216,6 +216,7 @@ Passing its result to an HTML parser would interpret the substituted markup.
 </details>
 
 **Previous:** [007 — Unicode, Encoding & Internationalization](007-strings-unicode-encoding-and-i18n.md).
+**Next:** [Arrays — Fundamentals, Identity & Memory](../004-arrays/001-arrays-fundamentals-identity-and-memory.md).
 
 ---
 

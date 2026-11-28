@@ -46,6 +46,14 @@ notes/
 | 007 | Strings: Unicode Units, Normalisation, Encoding & Internationalization | [007-strings-unicode-encoding-and-i18n.md](002-fundamentals/007-strings-unicode-encoding-and-i18n.md) |
 | 008 | Strings: Regex, Performance, Injection Boundaries & Identity Policies | [008-strings-regex-performance-and-security.md](002-fundamentals/008-strings-regex-performance-and-security.md) |
 
+### 004 — Arrays
+
+| # | Topic | Notes |
+|---|---|---|
+| 001 | Arrays: Object Model, Length, Holes, Identity, Copying & Nested Arrays | [001-arrays-fundamentals-identity-and-memory.md](004-arrays/001-arrays-fundamentals-identity-and-memory.md) |
+| 002 | Arrays: Mutation, Search, Transformation, Sorting, Copying Edits & Grouping | [002-arrays-core-apis-transformation-and-sorting.md](004-arrays/002-arrays-core-apis-transformation-and-sorting.md) |
+| 003 | Arrays: Engine Internals, Complexity, State, Async Work & Large Data | [003-arrays-performance-internals-and-engineering.md](004-arrays/003-arrays-performance-internals-and-engineering.md) |
+
 ---
 
 ## ✍️ Note Format

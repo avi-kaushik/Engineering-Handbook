@@ -185,6 +185,9 @@ skip deleted indexes; `find` still reads them. Neither contract gives a frozen s
 For sequential loops, concurrent starts and async sequences, see
 [005 — Async Work](005-iterable-iterator-protocols-and-generators.md#6-sequential-vs-concurrent-work).
 
+For Array-specific search, sorting, copying edits and grouping, continue with
+[Arrays — Core APIs](../004-arrays/002-arrays-core-apis-transformation-and-sorting.md).
+
 ---
 
 ## 5. Active Recall — Predict Before Expanding
