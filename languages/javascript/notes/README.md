@@ -54,6 +54,16 @@ notes/
 | 002 | Arrays: Mutation, Search, Transformation, Sorting, Copying Edits & Grouping | [002-arrays-core-apis-transformation-and-sorting.md](004-arrays/002-arrays-core-apis-transformation-and-sorting.md) |
 | 003 | Arrays: Engine Internals, Complexity, State, Async Work & Large Data | [003-arrays-performance-internals-and-engineering.md](004-arrays/003-arrays-performance-internals-and-engineering.md) |
 
+### 008 — Execution Model & Asynchronous JavaScript
+
+| # | Topic | Notes |
+|---|---|---|
+| 001 | Execution Contexts & Call Stack: GEC, Function Contexts, Preparation vs Execution, Run-to-Completion | [001-execution-contexts-and-call-stack.md](008-execution-model-and-asynchronous-javascript/001-execution-contexts-and-call-stack.md) |
+| 002 | Web APIs, Task Queues & Event Loop: Tasks vs Microtasks, Rendering, Node.js Phases | [002-web-apis-task-queues-and-event-loop.md](008-execution-model-and-asynchronous-javascript/002-web-apis-task-queues-and-event-loop.md) |
+| 003 | Hoisting & Temporal Dead Zone: Declaration Instantiation, Initialisation & Tricky Cases | [003-hoisting-and-temporal-dead-zone.md](008-execution-model-and-asynchronous-javascript/003-hoisting-and-temporal-dead-zone.md) |
+| 004 | JavaScript Execution Architecture: One Diagram, One Program, One 90-Second Answer | [004-javascript-execution-architecture.md](008-execution-model-and-asynchronous-javascript/004-javascript-execution-architecture.md) |
+| 005 | Asynchronous Programming: Callbacks, Promises, async/await, Combinators & Production Patterns | [005-asynchronous-programming.md](008-execution-model-and-asynchronous-javascript/005-asynchronous-programming.md) |
+
 ---
 
 ## ✍️ Note Format

@@ -108,6 +108,10 @@ written above `let x` can safely read it when called after initialisation.
 > behaviour. See [MDN: hoisting](https://developer.mozilla.org/en-US/docs/Glossary/Hoisting)
 > and [TDZ](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/let#temporal_dead_zone_tdz).
 
+**Deeper mechanism:** declaration instantiation, the full hoisting comparison, default
+parameters and module imports are covered in
+[Hoisting & Temporal Dead Zone](../008-execution-model-and-asynchronous-javascript/003-hoisting-and-temporal-dead-zone.md).
+
 ---
 
 ## 4. Critical Distinction — `const` vs Immutability

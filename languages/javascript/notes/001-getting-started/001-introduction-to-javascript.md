@@ -92,6 +92,8 @@ console.log("3");
 
 > One snippet covers four ideas: **single thread, host APIs, the event loop, and
 > non-blocking execution.** Even a 0 ms timer waits for the stack to clear.
+> Step 4 is shorthand: the loop *invokes* the callback in a new execution context. For the full
+> model, see [Web APIs, Task Queues & Event Loop](../008-execution-model-and-asynchronous-javascript/002-web-apis-task-queues-and-event-loop.md).
 
 ---
 

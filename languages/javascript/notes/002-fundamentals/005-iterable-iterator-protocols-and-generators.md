@@ -132,6 +132,8 @@ See [MDN: Promise.all](https://developer.mozilla.org/en-US/docs/Web/JavaScript/R
 [callback pitfalls](004-collection-traversal-and-iteration.md#4-mutation--async-callback-pitfalls)
 belong in the traversal note. Per-iteration binding capture remains in
 [002 — Loop Bindings](002-var-let-const.md#b-the-classic-asynchronous-loop).
+Promises, `await` scheduling, combinators and bounded concurrency are covered in
+[Asynchronous Programming](../008-execution-model-and-asynchronous-javascript/005-asynchronous-programming.md).
 
 ---
 
